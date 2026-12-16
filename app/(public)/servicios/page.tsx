@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 
 const services = [
   {
-    title: "Turismo",
+    title: "Chikis",
     description:
       "Apoyo para organizar informacion, documentacion y preparacion general para tu viaje.",
     icon: Plane,
